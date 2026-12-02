@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PricePlan - Simple Pricing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">Price<span>Plan.</span></div>
+        <a href="#pricing" class="nav-link">View Plans</a>
+    </header>
+
+    <main>
+        <section class="pricing-section" id="pricing">
+
+            <div class="heading">
+                <p class="tagline">SIMPLE & TRANSPARENT</p>
+                <h1>Choose the right plan for you.</h1>
+                <p class="subtitle">
+                    Everything you need to grow, create and achieve more.
+                </p>
+            </div>
+
+            <div class="billing-toggle">
+                <button id="monthly" class="active"
+                    aria-pressed="true">Monthly</button>
+
+                <button id="yearly"
+                    aria-pressed="false">Yearly</button>
+
+                <span class="save-label">Save 20%</span>
+            </div>
+
+            <div class="pricing-container">
+
+                <!-- Starter Plan -->
+                <article class="card">
+                    <h2>Starter</h2>
+                    <p class="description">Perfect for getting started.</p>
+
+                    <div class="price">
+                        ₹<span data-monthly="299"
+                               data-yearly="2870">299</span>
+                    </div>
+                    <p class="unit">per month</p>
+
+                    <a href="#contact" class="plan-button">
+                        Get Started
+                    </a>
+
+                    <ul class="features">
+                        <li>✓ Basic dashboard</li>
+                        <li>✓ 5 projects</li>
+                        <li>✓ Email support</li>
+                        <li>✓ Basic analytics</li>
+                        <li>✓ 1 user account</li>
+                    </ul>
+                </article>
+
+                <!-- Pro Plan -->
+                <article class="card popular">
+
+                    <div class="ribbon">POPULAR</div>
+
+                    <h2>Pro</h2>
+                    <p class="description">For growing professionals.</p>
+
+                    <div class="price">
+                        ₹<span data-monthly="599"
+                               data-yearly="5750">599</span>
+                    </div>
+                    <p class="unit">per month</p>
+
+                    <a href="#contact" class="plan-button">
+                        Choose Pro
+                    </a>
+
+                    <ul class="features">
+                        <li>✓ Advanced dashboard</li>
+                        <li>✓ Unlimited projects</li>
+                        <li>✓ Priority support</li>
+                        <li>✓ Advanced analytics</li>
+                        <li>✓ 5 user accounts</li>
+                    </ul>
+                </article>
+
+                <!-- Team Plan -->
+                <article class="card">
+                    <h2>Team</h2>
+                    <p class="description">Built for collaborative teams.</p>
+
+                    <div class="price">
+                        ₹<span data-monthly="999"
+                               data-yearly="9590">999</span>
+                    </div>
+                    <p class="unit">per month</p>
+
+                    <a href="#contact" class="plan-button">
+                        Choose Team
+                    </a>
+
+                    <ul class="features">
+                        <li>✓ Everything in Pro</li>
+                        <li>✓ Unlimited projects</li>
+                        <li>✓ 24/7 support</li>
+                        <li>✓ Custom analytics</li>
+                        <li>✓ Unlimited users</li>
+                    </ul>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <p>© 2026 PricePlan. Designed with simplicity.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
